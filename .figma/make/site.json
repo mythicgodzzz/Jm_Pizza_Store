@@ -1,0 +1,10 @@
+{
+  "description": "Create unique music tracks effortlessly with a loop-based tool featuring customizable drum patterns and synthesizer sounds for musicians and producers.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
